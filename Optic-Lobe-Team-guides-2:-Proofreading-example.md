@@ -1,6 +1,6 @@
 ## Overview
 
-This page takes one cell from "I'd like to work on this" to "done and recorded". It is written for the optic lobe team, who track their cells in the optic lobe targets sheet as well as in SeaTable. As the [Code of Conduct](https://github.com/htem/faab/wiki/Code-of-Conduct) says, only make edits that are clearly correct. The Neuroglancer tools (merge, split, find path) are described in the [README](optic-lobe-team-readme#proofreading-functions).
+This page takes one cell from "I'd like to work on this" to "done and recorded". It is written for the optic lobe team, who track their cells in the optic lobe targets sheet as well as in SeaTable. As the [Code of Conduct](https://github.com/htem/faab/wiki/Code-of-Conduct) says, only make edits that are clearly correct. The Neuroglancer tools (merge, split, find path) are described in the [README](optic-lobe-team-guides-1%3A-readme#proofreading-functions).
 
 **Use an external mouse with left and right buttons and a scroll wheel.** Proofreading relies on right-clicks (to move the position) and on scrolling (through slices) and control-scrolling (to zoom). With a trackpad, these are slow and easy to get wrong.
 
@@ -60,7 +60,7 @@ A changed root_id is fine by itself: the next update reads the cell's new ID fro
 
 ### After a split, check the xyz
 
-A split cuts one object into two, and the xyz stays where it was. If the xyz was on the part you split off, the row now points at that part and not at your cell. faab-ol-bot reports this as "Incorrect `point_xyz` (location on different root_id)" (see [Common errors](optic-lobe-team-common-errors#incorrect-point_xyz-location-on-different-root_id)).
+A split cuts one object into two, and the xyz stays where it was. If the xyz was on the part you split off, the row now points at that part and not at your cell. faab-ol-bot reports this as "Incorrect `point_xyz` (location on different root_id)" (see [Common errors](optic-lobe-team-guides-4%3A-common-errors#incorrect-point_xyz-location-on-different-root_id)).
 
 ![What a split can do to a row's point](images/optic-lobe-team/point-after-split.png)
 
@@ -81,7 +81,7 @@ When you fix something the sheet flagged (a yellow "xyz off the cell" row, a "mi
 
 - **Sheet:** set the status (**proofread** when done, **review** if you would like a second look), the pr_date, and a short note if needed (for example, "backbone seems fine"). Type dates year first (26-11-07), not day first.
 - **Every change gets your name.** Whenever you change a row (status, xyz, notes), put your name in proofreader and the date in pr_date, even for a small change such as marking an orphan fragment "stopped". Unsigned changes can't be followed up.
-- **SeaTable:** if the cell is missing, add it with the [minimal annotation](optic-lobe-team-readme#minimal-annotation). If it is there, update its status and add your initials as proofreader (and as annotator if you also labeled it). Then write "added" in the sheet's SeaTable column.
+- **SeaTable:** if the cell is missing, add it with the [minimal annotation](optic-lobe-team-guides-1%3A-readme#minimal-annotation). If it is there, update its status and add your initials as proofreader (and as annotator if you also labeled it). Then write "added" in the sheet's SeaTable column.
 - **Checking:** the checker sets the status to **checked** and fills in chk_date and checker.
 
 ## Statuses in the sheet

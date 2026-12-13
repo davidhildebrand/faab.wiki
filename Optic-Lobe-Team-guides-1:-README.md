@@ -9,9 +9,9 @@ This page collects resources, links, and working rules for the Female Adult *Aed
 | Left-right mirroring layer (Seba's mirroring transform) | [Mirroring Layer](https://spelunker.cave-explorer.org/#!middleauth+https://global.daf-apis.com/nglstate/api/v1/6739263583420416) |
 | SeaTable (FlyTable) annotation table | [aedes table](https://flytable.mrc-lmb.cam.ac.uk/workspace/148/dtable/aedes/?tid=0000&vid=0000) |
 | SeaTable Duplicates view | [Duplicates](https://flytable.mrc-lmb.cam.ac.uk/workspace/148/dtable/aedes/?tid=0000&vid=8yT4) |
-| Proofreading guide | [Proofreading guide](optic-lobe-team-proofreading-guide) |
-| SeaTable dos and don'ts | [SeaTable dos and don'ts](optic-lobe-team-seatable-dos-and-don'ts) |
-| Common errors and troubleshooting | [Common errors](optic-lobe-team-common-errors) |
+| Proofreading example | [Proofreading example](optic-lobe-team-guides-2%3A-proofreading-example) |
+| SeaTable dos and don'ts | [SeaTable dos and don'ts](optic-lobe-team-guides-3%3A-seatable-dos-and-don'ts) |
+| Common errors and troubleshooting | [Common errors](optic-lobe-team-guides-4%3A-common-errors) |
 | Proofreader's guide to neurons (in progress) | [Guide](https://docs.google.com/document/d/1xbFBlLT3rlvjgG52jCsPeI7adD_VoXARBuOPCJpX-S8/edit?usp=sharing) |
 | Dataset collaborators | [Aedes Users](https://docs.google.com/spreadsheets/d/1W0CLjIvgX9rl4ttqgjI3xr3zlL_hA86ZRW0-3-CGQTU/edit?usp=sharing) |
 
@@ -70,18 +70,18 @@ We use Neuroglancer (Spelunker) to view and proofread the neurons in this datase
 
 ## Proofreading
 
-Proofreading is a skill, and mastery takes time. As the Code of Conduct says, focus on the "low-hanging fruit" and only make edits that are clearly correct. The [Proofreading guide](optic-lobe-team-proofreading-guide) walks through one cell from start to finish. The two steps that prevent most problems:
+Proofreading is a skill, and mastery takes time. As the Code of Conduct says, focus on the "low-hanging fruit" and only make edits that are clearly correct. The [Proofreading example](optic-lobe-team-guides-2%3A-proofreading-example) walks through one cell from start to finish. The two steps that prevent most problems:
 
 1. **Check SeaTable before you start on a cell,** so that nobody redoes a cell that someone else has finished or is working on. See [Checking whether a cell is already in SeaTable](#checking-whether-a-cell-is-already-in-seatable).
 2. **Keep each cell's point on the cell.** See [Choosing point_xyz](#choosing-point_xyz).
 
-If an orphan fragment can easily be merged into a glial cell (particularly one with a soma), merge it and add the glial cell to SeaTable with superclass "glia": this lets us exclude these synapses from some analyses and helps future studies of glia. See the [Proofreading guide](optic-lobe-team-proofreading-guide).
+If an orphan fragment can easily be merged into a glial cell (particularly one with a soma), merge it and add the glial cell to SeaTable with superclass "glia": this lets us exclude these synapses from some analyses and helps future studies of glia. See the [Proofreading example](optic-lobe-team-guides-2%3A-proofreading-example).
 
 If you edit a neuron that belongs to another group's proofreading project (for example, by splitting a false merge with your own neuron), add your initials to its proofreader column and send the relevant person(s) a Slack message.
 
 ## SeaTable
 
-We use SeaTable (the FlyTable server) to annotate cell types and to keep track of who is working on what. It is shared, live data: every change you make, including changes to a shared view's sort order or filters, affects all other users immediately. SeaTable is powerful but not always user-friendly. For the short version, see [SeaTable dos and don'ts](optic-lobe-team-seatable-dos-and-don'ts).
+We use SeaTable (the FlyTable server) to annotate cell types and to keep track of who is working on what. It is shared, live data: every change you make, including changes to a shared view's sort order or filters, affects all other users immediately. SeaTable is powerful but not always user-friendly. For the short version, see [SeaTable dos and don'ts](optic-lobe-team-guides-3%3A-seatable-dos-and-don'ts).
 
 ### Views
 
@@ -149,7 +149,7 @@ point_xyz is the cell's anchor. The automatic updates follow the point, not the 
 
 The **bad supervoxel** view in SeaTable lists every row whose point maps to no segment. Check it now and then.
 
-**After you split a neuron, check its point.** A split cuts one object into two, and point_xyz stays where it was. If the point was on the part you split off, the row now follows that part and not your neuron. Click at the point after the split, and if something else gets selected, choose a new point on the main backbone of the neuron you kept. The Proofreading guide has an example: [After a split, check the xyz](optic-lobe-team-proofreading-guide#after-a-split-check-the-xyz).
+**After you split a neuron, check its point.** A split cuts one object into two, and point_xyz stays where it was. If the point was on the part you split off, the row now follows that part and not your neuron. Click at the point after the split, and if something else gets selected, choose a new point on the main backbone of the neuron you kept. The Proofreading example shows such a case: [After a split, check the xyz](optic-lobe-team-guides-2%3A-proofreading-example#after-a-split-check-the-xyz).
 
 [aedes_key_point()](https://flyconnectome.github.io/aedes/reference/aedes_key_point.html) chooses good points automatically and is wrapped by [aedes_add_neurons()](https://flyconnectome.github.io/aedes/reference/aedes_add_neurons.html).
 

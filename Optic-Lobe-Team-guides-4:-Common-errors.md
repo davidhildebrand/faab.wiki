@@ -18,7 +18,7 @@ In the bot's lines, the first root_id is the row's cell, the tab name tells you 
 
 **How it usually happens.**
 
-- **A split left the xyz behind.** The xyz sat on a part that was later split off, and it went with that part. See [After a split, check the xyz](optic-lobe-team-proofreading-guide#after-a-split-check-the-xyz) for a drawing and an example.
+- **A split left the xyz behind.** The xyz sat on a part that was later split off, and it went with that part. See [After a split, check the xyz](optic-lobe-team-guides-2%3A-proofreading-example#after-a-split-check-the-xyz) for a drawing and an example.
 - **The new xyz landed on a neighbor.** In the example above, the row's xyz was replaced during proofreading, and the new point sits on a neighboring cell that has its own row. The row's earlier xyz was still on the cell.
 - **"On no cell (empty space)".** The point is on a mitochondrion or outside the segmentation, where the segment is 0.
 
@@ -33,7 +33,7 @@ In the bot's lines, the first root_id is the row's cell, the tab name tells you 
 
 If you think the other object is really part of your cell, the two are not merged yet: merge them, or ask.
 
-The full steps, with screenshots, are in the [Proofreading guide](optic-lobe-team-proofreading-guide#4-keep-the-xyz-on-the-cell).
+The full steps, with screenshots, are in the [Proofreading example](optic-lobe-team-guides-2%3A-proofreading-example#4-keep-the-xyz-on-the-cell).
 
 ### Incorrect point_xyz (not a point)
 
@@ -43,7 +43,7 @@ The full steps, with screenshots, are in the [Proofreading guide](optic-lobe-tea
 
 **What it means.** The row has a root_id, but its xyz is not three numbers: it is blank, a number is missing, or there is text in the cell.
 
-**How to fix it.** Go to the cell in Neuroglancer, choose a point as in the [Proofreading guide](optic-lobe-team-proofreading-guide#4-keep-the-xyz-on-the-cell), copy it with the copy button, and paste it into xyz. It should read like `7878, 14205, 1225`: three whole numbers, in voxels, separated by commas.
+**How to fix it.** Go to the cell in Neuroglancer, choose a point as in the [Proofreading example](optic-lobe-team-guides-2%3A-proofreading-example#4-keep-the-xyz-on-the-cell), copy it with the copy button, and paste it into xyz. It should read like `7878, 14205, 1225`: three whole numbers, in voxels, separated by commas.
 
 ### Incorrect root_id (not 18 digits)
 
@@ -81,7 +81,7 @@ The full steps, with screenshots, are in the [Proofreading guide](optic-lobe-tea
 
 **What it means.** The same cell is on several rows with different statuses, and one of them is a word the update does not know, usually a typo. Differences between known statuses are not reported: the update settles those by itself.
 
-**How to fix it.** Correct the word on the row the bot names. Use one of the statuses in the [Proofreading guide](optic-lobe-team-proofreading-guide#statuses-in-the-sheet) (NEW, in progress, review, proofread, checked, adequate, stopped) or one of [SeaTable's statuses](optic-lobe-team-readme#statuses), spelled exactly.
+**How to fix it.** Correct the word on the row the bot names. Use one of the statuses in the [Proofreading example](optic-lobe-team-guides-2%3A-proofreading-example#statuses-in-the-sheet) (NEW, in progress, review, proofread, checked, adequate, stopped) or one of [SeaTable's statuses](optic-lobe-team-guides-1%3A-readme#statuses), spelled exactly.
 
 ### Conflicting proofreader (different people on one cell)
 
@@ -105,7 +105,7 @@ The full steps, with screenshots, are in the [Proofreading guide](optic-lobe-tea
 
 1. Look at the cell and decide which label is right. Ask if you are not sure.
 2. If SeaTable is right, change the row's annotation in the sheet.
-3. If the sheet is right, contact the SeaTable row's annotator before you change their entry, then correct SeaTable (see [Changing someone else's entry](optic-lobe-team-readme#changing-someone-elses-entry)).
+3. If the sheet is right, contact the SeaTable row's annotator before you change their entry, then correct SeaTable (see [Changing someone else's entry](optic-lobe-team-guides-1%3A-readme#changing-someone-elses-entry)).
 
 ### New annotation type (not in SeaTable yet)
 
@@ -127,8 +127,8 @@ The full steps, with screenshots, are in the [Proofreading guide](optic-lobe-tea
 
 **How to fix it.**
 
-1. Get the cell's current root_id at the row's xyz and search SeaTable for it in your own view (see [Checking whether a cell is already in SeaTable](optic-lobe-team-readme#checking-whether-a-cell-is-already-in-seatable)).
-2. If there is no row, add one with the [minimal annotation](optic-lobe-team-readme#minimal-annotation), using the same xyz as point_xyz, and write "added" in the sheet's SeaTable column.
+1. Get the cell's current root_id at the row's xyz and search SeaTable for it in your own view (see [Checking whether a cell is already in SeaTable](optic-lobe-team-guides-1%3A-readme#checking-whether-a-cell-is-already-in-seatable)).
+2. If there is no row, add one with the [minimal annotation](optic-lobe-team-guides-1%3A-readme#minimal-annotation), using the same xyz as point_xyz, and write "added" in the sheet's SeaTable column.
 3. If the cell had a SeaTable row before, its point_xyz is probably off the cell now: move that point back onto the cell instead of adding a second row.
 
 ### Photoreceptor assigned to >1 group
