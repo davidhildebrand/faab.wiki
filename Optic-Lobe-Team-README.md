@@ -1,5 +1,3 @@
-# README
-
 ## Overview
 
 This page collects resources, links, and working rules for the Female Adult *Aedes aegypti* Brain (FAAB) dataset, acquired in Wei-Chung Allen Lee's lab (Harvard Medical School). Everyone who works in the dataset agrees to the [Code of Conduct](https://github.com/htem/faab/wiki/Code-of-Conduct). More will be added in due course.
@@ -11,9 +9,9 @@ This page collects resources, links, and working rules for the Female Adult *Aed
 | Left-right mirroring layer (Seba's mirroring transform) | [Mirroring Layer](https://spelunker.cave-explorer.org/#!middleauth+https://global.daf-apis.com/nglstate/api/v1/6739263583420416) |
 | SeaTable (FlyTable) annotation table | [aedes table](https://flytable.mrc-lmb.cam.ac.uk/workspace/148/dtable/aedes/?tid=0000&vid=0000) |
 | SeaTable Duplicates view | [Duplicates](https://flytable.mrc-lmb.cam.ac.uk/workspace/148/dtable/aedes/?tid=0000&vid=8yT4) |
-| Proofreading guide | [Proofreading guide](team-ol-proofreading-guide) |
-| SeaTable dos and don'ts | [SeaTable dos and don'ts](team-ol-seatable-dos-and-donts) |
-| Common errors and troubleshooting | [Common errors](team-ol-common-errors) |
+| Proofreading guide | [Proofreading guide](optic-lobe-team-proofreading-guide) |
+| SeaTable dos and don'ts | [SeaTable dos and don'ts](optic-lobe-team-seatable-dos-and-don'ts) |
+| Common errors and troubleshooting | [Common errors](optic-lobe-team-common-errors) |
 | Proofreader's guide to neurons (in progress) | [Guide](https://docs.google.com/document/d/1xbFBlLT3rlvjgG52jCsPeI7adD_VoXARBuOPCJpX-S8/edit?usp=sharing) |
 | Dataset collaborators | [Aedes Users](https://docs.google.com/spreadsheets/d/1W0CLjIvgX9rl4ttqgjI3xr3zlL_hA86ZRW0-3-CGQTU/edit?usp=sharing) |
 
@@ -51,7 +49,7 @@ We use Neuroglancer (Spelunker) to view and proofread the neurons in this datase
 
 - Paste root_id number(s) into the Seg tab of the wclee_aedes_brain layer to display them with their annotations.
 
-![The Seg tab of the segmentation layer](images/team-ol/seg-tab.png)
+![The Seg tab of the segmentation layer](images/optic-lobe-team/seg-tab.png)
 
 *The Seg tab of the segmentation layer: paste root_ids into the box at the top. The selected neurons are listed below with their SeaTable labels*
 
@@ -72,18 +70,18 @@ We use Neuroglancer (Spelunker) to view and proofread the neurons in this datase
 
 ## Proofreading
 
-Proofreading is a skill, and mastery takes time. As the Code of Conduct says, focus on the "low-hanging fruit" and only make edits that are clearly correct. The [Proofreading guide](team-ol-proofreading-guide) walks through one cell from start to finish. The two steps that prevent most problems:
+Proofreading is a skill, and mastery takes time. As the Code of Conduct says, focus on the "low-hanging fruit" and only make edits that are clearly correct. The [Proofreading guide](optic-lobe-team-proofreading-guide) walks through one cell from start to finish. The two steps that prevent most problems:
 
 1. **Check SeaTable before you start on a cell,** so that nobody redoes a cell that someone else has finished or is working on. See [Checking whether a cell is already in SeaTable](#checking-whether-a-cell-is-already-in-seatable).
 2. **Keep each cell's point on the cell.** See [Choosing point_xyz](#choosing-point_xyz).
 
-If an orphan fragment can easily be merged into a glial cell (particularly one with a soma), merge it and add the glial cell to SeaTable with superclass "glia": this lets us exclude these synapses from some analyses and helps future studies of glia. See the [Proofreading guide](team-ol-proofreading-guide).
+If an orphan fragment can easily be merged into a glial cell (particularly one with a soma), merge it and add the glial cell to SeaTable with superclass "glia": this lets us exclude these synapses from some analyses and helps future studies of glia. See the [Proofreading guide](optic-lobe-team-proofreading-guide).
 
 If you edit a neuron that belongs to another group's proofreading project (for example, by splitting a false merge with your own neuron), add your initials to its proofreader column and send the relevant person(s) a Slack message.
 
 ## SeaTable
 
-We use SeaTable (the FlyTable server) to annotate cell types and to keep track of who is working on what. It is shared, live data: every change you make, including changes to a shared view's sort order or filters, affects all other users immediately. SeaTable is powerful but not always user-friendly. For the short version, see [SeaTable dos and don'ts](team-ol-seatable-dos-and-donts).
+We use SeaTable (the FlyTable server) to annotate cell types and to keep track of who is working on what. It is shared, live data: every change you make, including changes to a shared view's sort order or filters, affects all other users immediately. SeaTable is powerful but not always user-friendly. For the short version, see [SeaTable dos and don'ts](optic-lobe-team-seatable-dos-and-don'ts).
 
 ### Views
 
@@ -133,25 +131,25 @@ point_xyz is the cell's anchor. The automatic updates follow the point, not the 
 5. Before you save, double-check the point: clicking at that spot should select or deselect your neuron. Hovering shows the segment ID, which should be the cell's root_id.
 6. Copy the position: click the copy button (two overlapping squares) just to the right of the x, y, z readout at the top left. That puts the coordinates (in voxels) on your clipboard. Paste them into point_xyz.
 
-![A good point_xyz](images/team-ol/point-good.png)
+![A good point_xyz](images/optic-lobe-team/point-good.png)
 
 *A good point_xyz: the crosshair sits in clear cytoplasm of a large backbone profile (blue). Hovering there shows the neuron's ID in the layer bar (boxed: supervoxel → root_id, then its SeaTable label), and the readout at the top left (boxed) gives the position to copy*
 
-![A bad point_xyz](images/team-ol/point-mitochondrion.png)
+![A bad point_xyz](images/optic-lobe-team/point-mitochondrion.png)
 
 *A bad point_xyz: the crosshair sits on a mitochondrion, the unshaded patch inside the blue profile. Hovering shows segment 0 (boxed), so SeaTable gets supervoxel_id and root_id 0 for this row*
 
-![Copying the point](images/team-ol/position-readout.png)
+![Copying the point](images/optic-lobe-team/position-readout.png)
 
 *Copying the point. The mouse pointer is on the copy button (two overlapping squares, circled in yellow) just to the right of the white x, y, z position at the top left. Click it to copy that position in voxels (here 7582, 18621, 4996), then paste it into point_xyz. The orange numbers further right are only the mouse position, so don't copy those. The layer bar below shows the hovered supervoxel → root_id*
 
-![The same neuron in the 3D view](images/team-ol/point-3d.png)
+![The same neuron in the 3D view](images/optic-lobe-team/point-3d.png)
 
 *The same neuron in the 3D view. The crosshair marks the point, on the backbone and away from the soma (bottom right)*
 
 The **bad supervoxel** view in SeaTable lists every row whose point maps to no segment. Check it now and then.
 
-**After you split a neuron, check its point.** A split cuts one object into two, and point_xyz stays where it was. If the point was on the part you split off, the row now follows that part and not your neuron. Click at the point after the split, and if something else gets selected, choose a new point on the main backbone of the neuron you kept. The Proofreading guide has an example: [After a split, check the xyz](team-ol-proofreading-guide#after-a-split-check-the-xyz).
+**After you split a neuron, check its point.** A split cuts one object into two, and point_xyz stays where it was. If the point was on the part you split off, the row now follows that part and not your neuron. Click at the point after the split, and if something else gets selected, choose a new point on the main backbone of the neuron you kept. The Proofreading guide has an example: [After a split, check the xyz](optic-lobe-team-proofreading-guide#after-a-split-check-the-xyz).
 
 [aedes_key_point()](https://flyconnectome.github.io/aedes/reference/aedes_key_point.html) chooses good points automatically and is wrapped by [aedes_add_neurons()](https://flyconnectome.github.io/aedes/reference/aedes_add_neurons.html).
 

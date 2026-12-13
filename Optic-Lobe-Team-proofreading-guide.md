@@ -1,8 +1,6 @@
-# Proofreading guide
-
 ## Overview
 
-This page takes one cell from "I'd like to work on this" to "done and recorded". It is written for the optic lobe team, who track their cells in the optic lobe targets sheet as well as in SeaTable. As the [Code of Conduct](https://github.com/htem/faab/wiki/Code-of-Conduct) says, only make edits that are clearly correct. The Neuroglancer tools (merge, split, find path) are described in the [README](team-ol-readme#proofreading-functions).
+This page takes one cell from "I'd like to work on this" to "done and recorded". It is written for the optic lobe team, who track their cells in the optic lobe targets sheet as well as in SeaTable. As the [Code of Conduct](https://github.com/htem/faab/wiki/Code-of-Conduct) says, only make edits that are clearly correct. The Neuroglancer tools (merge, split, find path) are described in the [README](optic-lobe-team-readme#proofreading-functions).
 
 **Use an external mouse with left and right buttons and a scroll wheel.** Proofreading relies on right-clicks (to move the position) and on scrolling (through slices) and control-scrolling (to zoom). With a trackpad, these are slow and easy to get wrong.
 
@@ -46,15 +44,15 @@ How to choose the point:
 4. Double-check the point: clicking there should select or deselect your cell. Hovering shows the segment ID, which should be the cell's root_id.
 5. Copy the position: click the copy button (two overlapping squares) just to the right of the x, y, z readout at the top left, then paste into xyz (point_xyz in SeaTable).
 
-![Copying the point](images/team-ol/position-readout.png)
+![Copying the point](images/optic-lobe-team/position-readout.png)
 
 *Copying the point. The mouse pointer is on the copy button (two overlapping squares, circled in yellow) just to the right of the white x, y, z position at the top left. Click it to copy that position in voxels, then paste it into xyz. The orange numbers further right are only the mouse position, so don't copy those*
 
-![A good point](images/team-ol/point-good.png)
+![A good point](images/optic-lobe-team/point-good.png)
 
 *A good point: clear cytoplasm in a large backbone profile. Hovering shows the neuron's ID in the layer bar, and the top-left readout gives the xyz (both boxed)*
 
-![A bad point](images/team-ol/point-mitochondrion.png)
+![A bad point](images/optic-lobe-team/point-mitochondrion.png)
 
 *A bad point: on a mitochondrion inside the neuron. Hovering shows segment 0, so the row would attach to no neuron*
 
@@ -62,9 +60,9 @@ A changed root_id is fine by itself: the next update reads the cell's new ID fro
 
 ### After a split, check the xyz
 
-A split cuts one object into two, and the xyz stays where it was. If the xyz was on the part you split off, the row now points at that part and not at your cell. faab-ol-bot reports this as "Incorrect `point_xyz` (location on different root_id)" (see [Common errors](team-ol-common-errors#incorrect-point_xyz-location-on-different-root_id)).
+A split cuts one object into two, and the xyz stays where it was. If the xyz was on the part you split off, the row now points at that part and not at your cell. faab-ol-bot reports this as "Incorrect `point_xyz` (location on different root_id)" (see [Common errors](optic-lobe-team-common-errors#incorrect-point_xyz-location-on-different-root_id)).
 
-![What a split can do to a row's point](images/team-ol/point-after-split.png)
+![What a split can do to a row's point](images/optic-lobe-team/point-after-split.png)
 
 *What a split can do to a row's point. Left: the xyz (ringed dot) was placed on a side branch. Middle: the side branch did not belong to the cell and was split off (orange), and the xyz went with it, so the row now points at the split-off piece. Right: the fix is a new xyz on the main backbone of the cell you kept (blue)*
 
@@ -83,7 +81,7 @@ When you fix something the sheet flagged (a yellow "xyz off the cell" row, a "mi
 
 - **Sheet:** set the status (**proofread** when done, **review** if you would like a second look), the pr_date, and a short note if needed (for example, "backbone seems fine"). Type dates year first (26-11-07), not day first.
 - **Every change gets your name.** Whenever you change a row (status, xyz, notes), put your name in proofreader and the date in pr_date, even for a small change such as marking an orphan fragment "stopped". Unsigned changes can't be followed up.
-- **SeaTable:** if the cell is missing, add it with the [minimal annotation](team-ol-readme#minimal-annotation). If it is there, update its status and add your initials as proofreader (and as annotator if you also labeled it). Then write "added" in the sheet's SeaTable column.
+- **SeaTable:** if the cell is missing, add it with the [minimal annotation](optic-lobe-team-readme#minimal-annotation). If it is there, update its status and add your initials as proofreader (and as annotator if you also labeled it). Then write "added" in the sheet's SeaTable column.
 - **Checking:** the checker sets the status to **checked** and fills in chk_date and checker.
 
 ## Statuses in the sheet
